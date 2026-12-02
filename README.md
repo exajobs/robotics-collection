@@ -220,6 +220,7 @@ Atlas Robot in the DARPA Robotics Challenge Finals](https://www.cs.cmu.edu/~cga/
 * [PythonRobotics](https://github.com/AtsushiSakai/PythonRobotics) - Implementations of various robotics algorithms in python
 
 ### Related awesome lists ###
+* [Awesome Embodied AI](https://github.com/fendouai/awesome-embodied-ai)
 * [Awesome Artificial Intelligence](https://github.com/owainlewis/awesome-artificial-intelligence)
 * [Computer Vision Collection](https://github.com/exajobs/computer-vision-collection)
 * [Machine Learning Collection](https://github.com/exajobs/machine-learning-collection)
